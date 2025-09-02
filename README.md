@@ -54,13 +54,13 @@ Flow:
                        Output results to terminal or save to CSV/Parquet.
 
 📂 Project Structure
-
+```
 spark_pipeline/
 │
 ├── 📄 data.csv       # Raw input data
 ├── 🐍 pipeline.py    # Main Spark pipeline script
 └── 📘 README.md      # Project guide (you are here)
-
+```
 🚦 Getting Started
 
 1️⃣ Install Dependencies
@@ -71,7 +71,7 @@ spark_pipeline/
         python pipeline.py
 
 💡 Example Output
-
+```
 +-------+---+--------+
 |   name|age|    city|
 +-------+---+--------+
@@ -80,7 +80,7 @@ spark_pipeline/
 |   Mike| 28|  Sydney|
 |Charles| 26|  Miami |
 +-------+---+--------+
-
+```
 🌟 Why Spark?
 
 ✅ Scalable – From laptop to 100-node clusters
@@ -95,4 +95,5 @@ spark_pipeline/
 🔹 Add real-time streaming from Kafka
 
 💬 "Great data pipelines aren’t built in a day — but this one gets you started in five minutes."
+
 
